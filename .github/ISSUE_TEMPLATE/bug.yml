@@ -1,0 +1,55 @@
+name: Bug report
+description: Help us reproduce a problem in a test build or on the website.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. For account, privacy or security concerns, email support@tanksfreedom.com privately. Never post passwords, access codes, personal data or full logs."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Download or installation
+        - Launcher, updates or file repair
+        - Game settings or language
+        - Battle, bots or platoon
+        - Game crash
+        - Project website
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Version and platform
+      placeholder: "Build number and Windows version, or browser for website issues"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Include the tank, map and bot difficulty for battle issues.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: Paste only the relevant error message with personal details removed.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public report
+      options:
+        - label: I checked this report and its attachments for private data.
+          required: true
