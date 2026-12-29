@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to battles, the launcher or our website.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe a specific situation without personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you change and why?
+    validations:
+      required: true
