@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private help
+    url: https://discord.gg/tanksfreedom
+    about: Open a support ticket for issues that involve personal information.
+  - name: Project status and FAQ
+    url: https://tanksfreedom.com/en/#faq
+    about: Check development progress and common questions.
