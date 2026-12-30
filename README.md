@@ -38,9 +38,11 @@ Take a heavy tank through the streets of Himmelsdorf. Try the same corner again,
 
 [![Watch the launcher preview. The counters show sample data.](https://tanksfreedom.com/assets/launcher.webp)](https://www.youtube.com/watch?v=AXVS1zL22as)
 
+[▶ Watch the 11-second demo](https://tanksfreedom.com/assets/launcher.mp4) · Silent preview of the earlier interface. Download and player counters show **SAMPLE DATA**.
+
 Battles run offline. Downloads and updates need an internet connection. The mod will be free, with no subscriptions, paid upgrades or paid early access.
 
-In a [local test](https://tanksfreedom.com/en/news/), the launcher resumed an interrupted transfer after 32 MiB. In a separate [repair test](https://tanksfreedom.com/en/launcher/), it restored one missing file and one modified file. Full installation testing is still in progress. [See the launcher preview](https://www.youtube.com/watch?v=AXVS1zL22as) for a look at the interface. Its example counters are illustrative.
+In a [local test](https://tanksfreedom.com/en/news/), the launcher resumed an interrupted transfer after 32 MiB. In a separate [repair test](https://tanksfreedom.com/en/launcher/), it restored one missing file and one modified file. Full installation testing is still in progress. [Watch the longer preview on YouTube](https://www.youtube.com/watch?v=AXVS1zL22as).
 
 When the public installer is ready, look under [**Releases**](https://github.com/TANKS-FREEDOM/Launcher/releases) for the Windows installer and a checksum. The **Code** menu only downloads this documentation.
 
@@ -54,3 +56,4 @@ When the public installer is ready, look under [**Releases**](https://github.com
 ---
 
 TANKS FREEDOM is independent of Wargaming. Wargaming retains all rights to its trademarks and copyrighted material. This is an unofficial fan project without Wargaming’s endorsement or support.
+
